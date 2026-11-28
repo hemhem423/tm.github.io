@@ -194,6 +194,106 @@
         <div class="contact__inner">
           <div class="js-reveal">
             <p class="contact__text text-center">
+              Webディレクターとして、サイト制作のご相談を個人でもお受けしています。<br />
+              新規サイト制作・リニューアル、LP制作、既存サイトの修正・改善、要件整理・情報設計・ワイヤーフレーム作成など、まずは内容をお聞かせください。
+            </p>
+          </div>
+          <form
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            id="contact-form"
+          >
+            <input
+              type="hidden"
+              name="access_key"
+              value="68f24ea2-6100-4e85-b51c-c3a3b5571abc"
+            />
+            <input
+              type="hidden"
+              name="subject"
+              value="サイトからのお問い合わせ"
+            />
+            <input
+              type="hidden"
+              name="redirect"
+              value="https://tondama.com/contact/?sent=1"
+            />
+            <input
+              type="checkbox"
+              name="botcheck"
+              class="hidden"
+              style="display: none"
+            />
+            <div>
+              <label class="fg__lbl" for="f-name">お名前</label>
+              <input
+                class="fg__input"
+                type="text"
+                id="f-name"
+                name="お名前"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div>
+              <label class="fg__lbl" for="f-email">メールアドレス</label>
+              <input
+                class="fg__input"
+                type="email"
+                id="f-email"
+                name="メールアドレス"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div>
+              <label class="fg__lbl" for="f-type">相談の種類</label>
+              <select class="fg__input" id="f-type" name="相談の種類">
+                <option>新規サイト制作・リニューアル</option>
+                <option>LP制作</option>
+                <option>既存サイトの修正・改善</option>
+                <option>要件整理・情報設計・ワイヤーフレーム作成</option>
+                <option>ショップサイトのフロント制作</option>
+                <option>サーバー・ドメインまわりのご相談</option>
+                <option>その他</option>
+              </select>
+            </div>
+            <div>
+              <label class="fg__lbl" for="f-budget">予算感</label>
+              <select class="fg__input" id="f-budget" name="予算感">
+                <option>1〜3万円</option>
+                <option>3〜5万円</option>
+                <option>5〜10万円</option>
+                <option>10万円以上</option>
+                <option>未定・相談したい</option>
+              </select>
+            </div>
+            <div>
+              <label class="fg__lbl" for="f-when">希望時期</label>
+              <select class="fg__input" id="f-when" name="希望時期">
+                <option>なるべく早く</option>
+                <option>1か月以内</option>
+                <option>2〜3か月以内</option>
+                <option>未定</option>
+              </select>
+            </div>
+            <div>
+              <label class="fg__lbl" for="f-message">相談内容</label>
+              <textarea
+                class="fg__textarea"
+                id="f-message"
+                name="相談内容"
+                placeholder="サイトの目的・内容、ページ数やご希望の納期など"
+                required
+              ></textarea>
+            </div>
+            <button class="cf__submit" type="submit">送信する</button>
+            <p id="form-sent" class="text-center" hidden>
+              送信しました。内容を確認し、メールでお返事します。
+            </p>
+          </form>
+          <div class="js-reveal">
+            <p class="contact__text text-center">
               お問い合わせはメールにて承っております。<br />
               新規サイト制作・リニューアル、不具合等、サイト周辺環境に関することなら何でもご相談ください。
             </p>
@@ -258,5 +358,19 @@
     <!-- /.main-wrap -->
 
     <script src="/script.js"></script>
+    <script>
+      if (new URLSearchParams(location.search).get("sent") === "1") {
+        var form = document.getElementById("contact-form");
+        var msg = document.getElementById("form-sent");
+        if (form && msg) {
+          form
+            .querySelectorAll("div, button")
+            .forEach(function (el) {
+              el.style.display = "none";
+            });
+          msg.hidden = false;
+        }
+      }
+    </script>
   </body>
 </html>
