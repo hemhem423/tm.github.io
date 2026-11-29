@@ -448,11 +448,8 @@
         padding: 4rem 2rem;
     }
     .Skills__item {
-        grid-template-columns: 80px 1fr;
-        gap: 0 1.6rem;
-    }
-    .Skills__item:not(:last-child)::before {
-        left: 80px;
+        grid-template-columns: 1fr;
+        gap: 0;
     }
     .about-cta {
         padding: 4rem 2rem;
