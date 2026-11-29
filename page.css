@@ -838,6 +838,19 @@
     margin-bottom: 0;
 }
 
+.wd-section__list {
+    font-size: clamp(1.45rem, 1.6vw, 1.65rem);
+    color: #444;
+    line-height: 2.1;
+    list-style: none;
+    padding: 0;
+}
+
+.wd-section__list li::before {
+    content: '・';
+    color: var(--color-coral);
+}
+
 
 /* ---- Challenge Cards ---- */
 
