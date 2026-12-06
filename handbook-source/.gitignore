@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+*.pyc
+qa-redesign/
+qa-text-revision/
+*プレビュー.html

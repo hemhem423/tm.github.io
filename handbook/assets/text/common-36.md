@@ -1,6 +1,6 @@
 # 36 公式資料と更新の確認先
 
-確認日はいずれも2026年11月29日です。本文の番号と対応します。製品のメニュー、機能、提供条件は変わるため、実案件で設定・提案するときに該当ページを再確認してください。本文は公式仕様を要約し、実務上の運用案は本書の提案として記載しています。
+出典[1]〜[42]の当初の確認日は2026年11月29日です。今回追加した[43]〜[45]は2026年12月6日に確認しました。本文の番号と対応します。製品のメニュー、機能、提供条件は変わるため、実案件で設定・提案するときに該当ページを再確認してください。本文は公式仕様を要約し、実務上の運用案は本書の提案として記載しています。
 
 ## GA4と計測
 
@@ -189,3 +189,23 @@ https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-
 ## 実務に適用するとき
 
 公開設定、内容の正確さ、フォーム受付、計測を、実案件の実装で確認します。CMSや外部サービスの契約・権限・保存条件、業界固有の表示条件は、その案件の責任者と確認します。基準の一部を点検しただけで、すべての適合性を確認したと扱いません。
+
+## 2026年12月6日の本文改訂で追加した確認先
+
+[43] Google Analytics Scopes of traffic-source dimensions
+
+https://support.google.com/analytics/answer/11080067?hl=ja
+
+ユーザー・セッション・イベントの分類軸と、参照元の使い分け。確認日：2026年12月6日。
+
+[44] Google Analytics Verify data collection
+
+https://support.google.com/analytics/answer/9333790?hl=ja
+
+DebugView・リアルタイム・通常レポートの使い分けと処理時間。確認日：2026年12月6日。
+
+[45] Google Ads About enhanced conversions for leads
+
+https://support.google.com/google-ads/answer/15713840?hl=ja
+
+営業での成果と広告をつなぐリードの拡張コンバージョン。確認日：2026年12月6日。

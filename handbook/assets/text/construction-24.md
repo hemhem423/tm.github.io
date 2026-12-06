@@ -97,3 +97,11 @@ https://developers.google.com/speed/docs/insights/v5/about
 [B20] Google Search AI optimization guide
 https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 AI検索でも有用な内容とSEOの基本を確認。
+
+## 2026年12月6日の本文改訂で追加した確認先
+
+[B21] 消費者庁 訪問販売等の適用除外に関するQ＆A
+
+https://www.no-trouble.caa.go.jp/qa/exclusion.html
+
+消費者による訪問依頼と、契約内容の認識などを踏まえた適用除外の考え方。確認日：2026年12月6日。

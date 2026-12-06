@@ -1,0 +1,25 @@
+{
+  "published_route_checks": 93,
+  "revised_chapter_responsive_checks": 44,
+  "widths": [
+    360,
+    390,
+    768,
+    1440
+  ],
+  "prefix_search_copy_resume_menu": "passed",
+  "portable_preview_navigation_copy_pdf_download": "passed",
+  "javascript_errors": [],
+  "layout_failures": [],
+  "http_errors": [],
+  "documents": {
+    "common_pages": 46,
+    "construction_pages": 29,
+    "rendered_pages_visually_reviewed": 75,
+    "toc_entries_verified": 60,
+    "revised_text_fragments_verified": 111,
+    "drive_original_ids_preserved": 4,
+    "drive_md5_matches_local": true
+  },
+  "document_download_source": "existing Google Drive URLs; updated files verified by MD5"
+}

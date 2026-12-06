@@ -1,0 +1,20 @@
+{
+  "html_pages": 94,
+  "internal_links_and_fragments": "passed",
+  "checks": [
+    "32 responsive page checks",
+    "motion setting persists",
+    "task filters keep independent book links",
+    "funnel recalculates correctly",
+    "aliases and empty search state",
+    "chart changes metric and explanation",
+    "wireframe, bookmark, read progress and resume",
+    "stage explorer and quiz feedback",
+    "case annotations and image zoom",
+    "mobile contents and escape key",
+    "reduced motion preference respected",
+    "chapter text readable without JavaScript"
+  ],
+  "javascript_errors": [],
+  "layout_failures": []
+}
